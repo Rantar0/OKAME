@@ -99,6 +99,33 @@
             margin-bottom: 16px;
         }
         
+        /* リンク一覧 */
+        .link-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+        
+        .link-list li {
+            margin-bottom: 12px;
+        }
+        
+        .link-list a {
+            display: block;
+            padding: 16px;
+            border: 2px solid #2c5aa0;
+            border-radius: 8px;
+            background: #e8f4f8;
+            color: #2c5aa0;
+            font-weight: bold;
+            text-decoration: underline;
+            overflow-wrap: anywhere;
+        }
+        
+        .link-list a:active {
+            background: #cfe8f1;
+        }
+        
         /* ステータスバー */
         .status {
             position: fixed;
@@ -272,6 +299,13 @@
         <div id="schedule-content">
             <div class="empty">年間計画を読み込んでいます...</div>
         </div>
+        
+        <!-- リンク一覧 -->
+        <h2>🔗 リンク一覧</h2>
+        <ul class="link-list">
+            <li><a href="https://drive.google.com/file/d/1H2wdRdQ5G2r30zE7akaAeimPk4EqBKbM/view?usp=drive_link" target="_blank" rel="noreferrer">①ありあけ健康友の会班会メニュー.pdf</a></li>
+            <li><a href="https://drive.google.com/file/d/1LrrT9ixyLL9wDKPqLjoSzkDCLMnGQyiX/view?usp=drive_link" target="_blank" rel="noreferrer">②おおむた生涯学習メニュー.pdf</a></li>
+        </ul>
         
         <!-- フッター余白 -->
         <div style="height: 80px;"></div>
